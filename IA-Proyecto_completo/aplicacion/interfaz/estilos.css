@@ -1,0 +1,90 @@
+/* Estilos limitados a la interfaz principal. */
+.gradio-container { max-width: 1320px !important; width: 100% !important; margin: auto !important; }
+#cabecera { background: #142b46; padding: 12px 18px; border-radius: 8px; }
+#cabecera h1 { color: white !important; font-size: 25px !important; margin: 0 0 4px !important; }
+#cabecera p { color: white !important; margin: 0 !important; }
+#aviso { background: #e1eaf5; padding: 8px 12px; border-radius: 6px; }
+#aviso p { color: #334155 !important; margin: 0 !important; }
+#distribucion { align-items: flex-start; gap: 14px; }
+#panel-formulario, #panel-resultados { box-sizing: border-box; background: white; border: 1px solid #cbd5e1; border-radius: 9px; padding: 12px !important; min-width: 0; }
+.titulo-seccion { margin: 0 !important; padding: 0 !important; }
+.titulo-seccion h2 { color: #142b46 !important; font-size: 18px !important; margin: 4px 0 !important; }
+#panel-formulario input, #mensajes textarea { color: #172b43 !important; background: white !important; font-size: 15px !important; }
+#panel-formulario input:focus, #mensajes textarea:focus { outline: 2px solid #245d99; outline-offset: -2px; }
+#panel-formulario .fila-campos { align-items: stretch; gap: 10px; }
+#evaluar { background: #245d99 !important; color: white !important; }
+#estado-modelo { background: #e1eaf5; border-radius: 6px; padding: 10px; }
+#estado-modelo h3, #estado-modelo p { color: #334155 !important; margin: 4px 0 !important; }
+#pie { text-align: center; padding: 6px; }
+@media (max-width: 850px) {
+  #distribucion { flex-direction: column !important; align-items: stretch !important; }
+  #panel-formulario, #panel-resultados { width: 100% !important; flex: 1 1 auto !important; min-width: 0 !important; }
+}
+@media (max-width: 520px) { #panel-formulario .fila-campos { flex-direction: column; } }
+
+/* Estados de validación */
+#mensajes .validacion { padding: 12px; border: 1px solid; border-radius: 6px; line-height: 1.5; overflow-wrap: anywhere; }
+#mensajes .validacion strong { font-size: 16px; }
+#mensajes .validacion p { margin: 5px 0 0; color: inherit !important; }
+#mensajes .validacion ul { margin: 8px 0 0; padding-left: 22px; list-style: disc; }
+#mensajes .validacion li { margin: 4px 0; color: inherit !important; }
+#mensajes .espera { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+#mensajes .error { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+#mensajes .exito { background: #f0fdf4; color: #166534; border-color: #bbf7d0; }
+#panel-formulario label > span { font-weight: 600; }
+
+#estado-modelo li { color: #334155 !important; }
+#estado-modelo strong { color: #142b46 !important; }
+
+#estado-modelo { background: transparent; padding: 0; }
+.modelo-panel, .agente-panel { box-sizing: border-box; padding: 14px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #172b43; }
+.modelo-panel h3, .agente-panel h3 { font-size: 16px; margin: 0 0 8px; color: #142b46; }
+.modelo-panel h4 { font-size: 14px; margin: 12px 0 8px; }
+.modelo-resumen { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 10px 0; border-bottom: 1px solid #dbe3ed; }
+.modelo-resumen span { display: block; font-size: 12px; color: #475569; }
+#estado-modelo .modelo-resumen strong { display: block; font-size: 26px; line-height: 1.3; }
+#estado-modelo .nivel.low { color: #166534 !important; }
+#estado-modelo .nivel.medium { color: #925c0b !important; }
+#estado-modelo .nivel.high { color: #b42323 !important; }
+.prob-fila { margin: 8px 0; }
+.prob-etiqueta { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; }
+.prob-pista { height: 10px; background: #e5eaf0; border-radius: 8px; overflow: hidden; margin-top: 4px; }
+.prob-barra { height: 100%; border-radius: 8px; }
+.prob-barra.low { background: #27855b; } .prob-barra.medium { background: #b58124; } .prob-barra.high { background: #b94343; }
+#estado-modelo .modelo-nota, .agente-panel p { font-size: 12px; color: #475569 !important; margin: 10px 0 0; }
+.modelo-espera { background: #f1f5f9; } .modelo-aviso { background: #fff7ed; border-color: #fdba74; }
+#estado-modelo .modelo-aviso h3, #estado-modelo .modelo-aviso p { color: #92400e !important; }
+.json-tecnico { --body-text-color: #172b43; --body-text-color-subdued: #475569; }
+@media (max-width: 420px) { .modelo-resumen { grid-template-columns: 1fr; } }
+
+/* Refinamiento etapa 11 */
+#cabecera { padding: 9px 14px; }
+#distribucion { gap: 10px; }
+#panel-formulario, #panel-resultados { padding: 9px !important; }
+#panel-formulario .fila-campos { gap: 7px; }
+#panel-formulario input { min-height: 34px !important; padding: 5px 8px !important; }
+#panel-formulario button { min-height: 36px; }
+#mensajes .validacion { padding: 8px; }
+.modelo-panel, .agente-panel { padding: 10px; overflow-wrap: anywhere; }
+.modelo-resumen { padding: 5px 0; }
+.modelo-panel h4 { margin: 7px 0 4px; }
+.prob-fila { margin: 5px 0; }
+.prob-pista { height: 7px; }
+.agente-panel .decision-agente { display: block; font-size: 20px; line-height: 1.3; }
+.agente-panel p { font-size: 14px; line-height: 1.5; margin: 6px 0 0; }
+.agente-low { background: #f0fdf4; border-color: #86cba1; color: #166534; }
+.agente-medium { background: #fffbeb; border-color: #e4bd72; color: #80510a; }
+.agente-high { background: #fef2f2; border-color: #efaaaa; color: #991b1b; }
+#detalles-tecnicos { min-width: 0; width: 100%; box-sizing: border-box; }
+#detalles-tecnicos .json-tecnico { max-height: 300px; overflow: auto; min-width: 0; --body-text-color: #172b43; --body-text-color-subdued: #334155; --jse-theme-color: #245d99; --jse-text-color: #172b43; --jse-value-color-string: #854019; --jse-value-color-number: #075985; --jse-key-color: #172b43; }
+@media (max-width: 850px) {
+ #panel-formulario input, #panel-formulario button { min-height: 44px !important; font-size: 16px !important; }
+ #panel-formulario, #panel-resultados, #detalles-tecnicos { max-width: 100%; min-width: 0 !important; }
+ #cabecera h1 { font-size: 21px !important; }
+}
+@media (max-width: 520px) {
+ #panel-formulario .fila-campos { flex-direction: column !important; }
+ #panel-formulario .fila-campos > * { min-width: 0 !important; width: 100% !important; }
+ .agente-panel .decision-agente { font-size: 18px; }
+ #detalles-tecnicos .json-tecnico { max-height: 250px; }
+}
